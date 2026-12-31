@@ -1,0 +1,19 @@
+{
+  "exclude": [
+    "*"
+  ],
+  "include": [
+    "index.html",
+    "style.css",
+    "script.js",
+    "robots.txt",
+    "sitemap.xml",
+    "ロゴ.jpg",
+    "logo_trimmed.png",
+    "bodytrainerayaka2-light.webp",
+    "contest-win-light.webp",
+    "90日プロジェクト2.png",
+    "９０日モニター2.png",
+    "profile_ayaka.png"
+  ]
+}
